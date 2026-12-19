@@ -1,0 +1,19 @@
+PASS Lemma 1: c(delta) = a0 + b0 delta^-1/2 under the capacity hypothesis (max rel. dev. 4.9e-16)
+PASS Lemma 1: hypothesis is not vacuous (closed form fails when Qbar < threshold; dev 1.689)
+PASS Prop 1(i): closed-form quota attains the brute-force optimum (234 cases, worst rel. shortfall 8.2e-16)
+PASS Prop 1(i): plan active iff p > MC(rho A n_p)
+PASS Prop 1(ii): k(rho) monotone in rho, h, a0, b0
+PASS Prop 1(iii): unlimited iff h theta/(2 nbar^2) > a0 and rho >= rho*(h)
+PASS Prop 1(iv): weak gain always, strict iff p > MC
+PASS Prop 2(i): member's count n(q) = min{nbar, sqrt(h theta/(2q))}, nonincreasing, range [n_p, nbar] (244 cases)
+PASS Prop 2(ii): indifference fee is nonnegative for every q in [0, p]
+PASS Prop 2(iii): maximal tariff profit equals the quota plan's (worst rel. dev. 3.0e-15)
+PASS Prop 2(iii): optimal price q* = h theta/(2 K*^2); = MC when interior, = p when inactive, [0, q_low] when unlimited
+PASS Prop 2(iv): same shipment count under both instruments
+PASS Prop 3(i): plan choice monotone none -> G -> H in h (300 menus x 27 distances)
+PASS Prop 3(ii): thresholds nonincreasing in d when r = 0
+INFO Prop 3(ii): a positive credit CAN reverse the ordering in d (reversal found: True)
+PASS Cor 1: K* = min{k(rho), S_bar T/N} attains the brute-force optimum (140 cases)
+PASS Cor 1 (condition fails): K* = min{nbar, k_out} > S_bar T/N attains the brute-force optimum (293 cases)
+
+0 failing test(s).
